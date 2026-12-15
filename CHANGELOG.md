@@ -4,6 +4,15 @@ Novità di MD Reader, versione per versione. Le release (APK per Android,
 installer e zip per Windows) sono in
 [GencoMattia/md-reader-releases](https://github.com/GencoMattia/md-reader-releases/releases).
 
+## 0.3.0
+
+- Analisi dello stile (menu ⋮ → "Analisi dello stile…"): segnala i tratti che la ricerca trova più spesso nella prosa generata da un'AI. Sono costruzioni come "non era X, era Y", espressioni abusate nella narrativa dei modelli, emozioni dichiarate invece che mostrate, trattini lunghi negli incisi, connettivi a inizio frase, frasi brevissime in serie, stesso inizio di frase, frasi ripetute nel file e paragrafi dal ritmo uniforme. Mostra anche la punteggiatura della narrazione (virgola prima di "e", punti e virgola) confrontata con la prosa italiana umana. Non dà una percentuale: indica i passaggi da rileggere. Gira tutta sul dispositivo e si aggiorna quando il testo cambia.
+- "Evidenzia nel testo": sottolineatura ondulata sui passaggi segnalati (toccandola si legge il motivo) e una barretta a sinistra dei paragrafi dal ritmo uniforme.
+- Modalità Suggerimento in Modifica: con l'interruttore "Suggerimento" acceso, il testo scritto diventa un'aggiunta, quello cancellato un'eliminazione (resta barrato) e scrivere sopra una selezione una sostituzione, come i suggerimenti di Google Docs. Vale anche per incolla, taglia e le correzioni della tastiera. Cancellare dentro un proprio suggerimento lo modifica davvero, Backspace salta il testo già eliminato e le modifiche accanto a un suggerimento si uniscono a quello. L'a capo e l'unione di due paragrafi non diventano suggerimenti. L'interruttore resta come lo lasci.
+- Si lavora anche su più paragrafi. Un commento evidenzia ogni paragrafo e mette il commento in fondo all'ultimo; l'app lo mostra come un commento solo, e le istruzioni per l'AI lo spiegano. Eliminazioni, sostituzioni (anche dai pulsanti Elimina e Sostituisci), Suggerimento e Sposta mettono un segno per paragrafo e lasciano gli a capo.
+- Sul telefono, in Modifica, una riga sopra le scorciatoie aiuta a selezionare con precisione: col cursore in un punto seleziona la parola, la frase o il paragrafo; con del testo selezionato allarga o restringe l'inizio e la fine di una parola alla volta.
+- "Sposta" (nel menu della selezione e tra le scorciatoie): seleziona il testo, tocca il punto di arrivo e premi "Sposta qui". Con Suggerimento acceso diventa un'eliminazione all'origine e un'aggiunta nel punto nuovo.
+
 ## 0.2.1
 
 - Passaggio tra lettura e modifica più chiaro: sul telefono un pulsante "Modifica" in basso a destra, sempre visibile, e "✓ Fine" in alto per tornare a leggere (anche il tasto Indietro torna alla lettura); su desktop un interruttore "Leggi | Modifica" al centro della barra, che mostra la modalità attuale.
