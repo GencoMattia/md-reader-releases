@@ -4,6 +4,14 @@ Novità di MD Reader, versione per versione. Le release (APK per Android,
 installer e zip per Windows) sono in
 [GencoMattia/md-reader-releases](https://github.com/GencoMattia/md-reader-releases/releases).
 
+## 0.4.0
+
+- Segnapagina per la revisione: tieni premuto un paragrafo in lettura e scegli "Segnapagina qui". Sotto il paragrafo compare una fascia colorata "Revisione arrivata qui", ben visibile anche scorrendo veloce, e una tacca sulla barra di avanzamento in alto. Riaprendo il file l'app ti propone di tornarci ("Vai"); dal menu ⋮ ci sono "Vai al segnapagina" e "Togli il segnapagina". Un segnapagina per file, salvato sul dispositivo: non modifica il file e non va su GitHub, quindi telefono e PC hanno ciascuno il proprio. Resta agganciato al paragrafo anche se aggiungi commenti o il testo prima cambia.
+- La pressione lunga su un paragrafo apre un piccolo menu con "Commenta il paragrafo" e il segnapagina.
+- Il segnapagina si vede anche in Modifica: il paragrafo segnato ha lo sfondo colorato e la sottolineatura. Da Modifica lo metti col menu della selezione ("Segnapagina", sul paragrafo del cursore) e "Vai al segnapagina" funziona anche lì.
+- Passando tra lettura e Modifica resti allo stesso punto del testo, invece di tornare all'inizio del file.
+- Selezione precisa sul telefono: allargando la fine, la selezione si ferma a fine parola e prende la punteggiatura un segno per volta ("bruciarmi", poi ".", poi "»"); restringendo fa lo stesso passo all'indietro. Gli apostrofi dentro le parole ("dell'altra") restano parte della parola.
+
 ## 0.3.0
 
 - Analisi dello stile (menu ⋮ → "Analisi dello stile…"): segnala i tratti che la ricerca trova più spesso nella prosa generata da un'AI. Sono costruzioni come "non era X, era Y", espressioni abusate nella narrativa dei modelli, emozioni dichiarate invece che mostrate, trattini lunghi negli incisi, connettivi a inizio frase, frasi brevissime in serie, stesso inizio di frase, frasi ripetute nel file e paragrafi dal ritmo uniforme. Mostra anche la punteggiatura della narrazione (virgola prima di "e", punti e virgola) confrontata con la prosa italiana umana. Non dà una percentuale: indica i passaggi da rileggere. Gira tutta sul dispositivo e si aggiorna quando il testo cambia.
