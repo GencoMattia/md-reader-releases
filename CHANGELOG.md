@@ -4,6 +4,21 @@ Novità di MD Reader, versione per versione. Le release (APK per Android,
 installer e zip per Windows) sono in
 [GencoMattia/md-reader-releases](https://github.com/GencoMattia/md-reader-releases/releases).
 
+## 0.5.0
+
+- Senza rete si legge e si modifica: ogni capitolo aperto resta sul dispositivo, si apre subito e poi si aggiorna da GitHub. Se la rete manca, accanto al nome compare "copia offline" e le modifiche aspettano lì finché non puoi salvarle. Funzionano anche le frecce e l'indice della cartella, con l'ultimo elenco visto.
+- Riaprendo un capitolo riprendi dal paragrafo che stavi leggendo. È sul dispositivo, come il segnapagina, che resta separato e si mette sempre a mano.
+- Le note si lavorano in fila: toccandone una nell'elenco la pagina va al suo punto nel testo, la scheda ha le frecce per la precedente e la seguente, e dopo Risolvi, Accetta o Rifiuta passa da sola alla prossima.
+- "Annulla" dopo aver risolto, accettato, rifiutato o eliminato una nota.
+- Un commento già scritto si può correggere dalla sua scheda (matita).
+- In Modifica, Annulla e Ripeti ricordano le modifiche anche dopo essere passati dalla lettura.
+- Nella schermata iniziale "● da salvare su GitHub" segna i capitoli con modifiche non ancora inviate.
+- Corretto: il testo scritto mentre un commit era in corso andava perso. Ora resta, come modifica da salvare.
+- Corretto: se le stesse righe erano cambiate anche su GitHub, riaprendo il file i segni di conflitto comparivano senza spiegazione. Ora l'app avvisa e ti porta al punto.
+- Corretto: con modifiche in sospeso non veniva proposto di andare al segnapagina.
+- Corretto: i capitoli aperti con le frecce non comparivano subito tra i recenti.
+- Gli errori di rete sono spiegati in italiano, e se GitHub non risponde l'app smette di aspettare dopo 20 secondi.
+
 ## 0.4.0
 
 - Segnapagina per la revisione: tieni premuto un paragrafo in lettura e scegli "Segnapagina qui". Sotto il paragrafo compare una fascia colorata "Revisione arrivata qui", ben visibile anche scorrendo veloce, e una tacca sulla barra di avanzamento in alto. Riaprendo il file l'app ti propone di tornarci ("Vai"); dal menu ⋮ ci sono "Vai al segnapagina" e "Togli il segnapagina". Un segnapagina per file, salvato sul dispositivo: non modifica il file e non va su GitHub, quindi telefono e PC hanno ciascuno il proprio. Resta agganciato al paragrafo anche se aggiungi commenti o il testo prima cambia.
