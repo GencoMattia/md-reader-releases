@@ -4,6 +4,16 @@ Novità di MD Reader, versione per versione. Le release (APK per Android,
 installer e zip per Windows) sono in
 [GencoMattia/md-reader-releases](https://github.com/GencoMattia/md-reader-releases/releases).
 
+## 0.7.0 - 2026-12-25
+
+Una collezione per mettere da parte brani di testo, ritrovarli con precisione e inserirli dove servono.
+
+- Collezione: metti da parte un pezzo di testo e lo ritrovi quando serve. In lettura tieni premuta una frase e scegli "Metti in collezione": la frase o il paragrafo. Con "Scegli le parole…", col mouse su PC e in Modifica vale per la selezione. Il brano è salvato subito, con capitolo e data; dall'avviso puoi aggiungere i dettagli o annullare.
+- Ogni brano può avere una raccolta, delle etichette e una nota. La collezione si apre dalla schermata iniziale o dal menu ⋮ di un capitolo.
+- Nella collezione si cerca per inizio di parola, per frase esatta tra virgolette, escludendo una parola con il meno davanti, e si filtra per raccolta, etichetta, capitolo e periodo. "Alla lettera" distingue accenti e maiuscole.
+- "Inserisci brano" in Modifica: tocca il punto, scegli il brano e finisce lì, con "Annulla". Con Suggerimento attivo entra come proposta da accettare o rifiutare.
+- I brani stanno solo su questo dispositivo e si perdono disinstallando l'app. Dal menu ⋮ della collezione li esporti in uno zip e li importi, anche su un altro dispositivo.
+
 ## 0.6.0 - 2026-12-24
 
 Si commenta, si cerca e si propongono modifiche direttamente dalla lettura, e si confrontano le versioni del capitolo.
