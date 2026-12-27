@@ -4,6 +4,13 @@ Novità di MD Reader, versione per versione. Le release (APK per Android,
 installer e zip per Windows) sono in
 [GencoMattia/md-reader-releases](https://github.com/GencoMattia/md-reader-releases/releases).
 
+## 0.7.1 - 2026-12-27
+
+La linea di avanzamento resta visibile mentre leggi e segna il punto giusto.
+
+- La linea che mostra a che punto sei del capitolo resta visibile anche scorrendo in avanti: i comandi si nascondono come prima, la linea sale in cima alla pagina.
+- Corretto: la linea di avanzamento poteva saltare avanti e tornare indietro nei capitoli che alternano battute brevi e paragrafi lunghi. Ora segue il testo, e la tacca del segnapagina usa la stessa misura.
+
 ## 0.7.0 - 2026-12-25
 
 Una collezione per mettere da parte brani di testo, ritrovarli con precisione e inserirli dove servono.
