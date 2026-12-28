@@ -4,6 +4,13 @@ Novità di MD Reader, versione per versione. Le release (APK per Android,
 installer e zip per Windows) sono in
 [GencoMattia/md-reader-releases](https://github.com/GencoMattia/md-reader-releases/releases).
 
+## 0.7.2 - 2026-12-28
+
+Su PC i comandi non si perdono più mentre leggi.
+
+- Su PC, quando i comandi si nascondono, resta un tasto in alto a destra che li riapre.
+- Corretto: su PC i comandi nascosti da un clic sulla pagina o dalla tastiera non tornavano girando la rotella all'indietro. Ora tornano, come sul telefono scorrendo indietro.
+
 ## 0.7.1 - 2026-12-27
 
 La linea di avanzamento resta visibile mentre leggi e segna il punto giusto.
